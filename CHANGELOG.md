@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-10-19)
+## Unreleased (2026-11-29)
 
 <section class="bug-fixes">
 
@@ -20,9 +20,9 @@
 
 ### Closed Issues
 
-This release closes the following issue:
+A total of 2 issues were closed in this release:
 
-[#11209](https://github.com/stdlib-js/stdlib/issues/11209)
+[#11209](https://github.com/stdlib-js/stdlib/issues/11209), [#16332](https://github.com/stdlib-js/stdlib/issues/16332)
 
 </section>
 
@@ -34,6 +34,11 @@ This release closes the following issue:
 
 <details>
 
+-   [`4610233`](https://github.com/stdlib-js/stdlib/commit/46102338dc4b490af0e03c7698d44f0f2e87eb6e) - **chore:** fix lint errors [(#16385)](https://github.com/stdlib-js/stdlib/pull/16385) _(by Philipp Burckhardt)_
+-   [`43a6e68`](https://github.com/stdlib-js/stdlib/commit/43a6e68eb642adc5335a9710b01142c35b329e87) - **chore:** fix JavaScript lint errors [(#16337)](https://github.com/stdlib-js/stdlib/pull/16337) _(by AKULA MANOJ)_
+-   [`ebd2121`](https://github.com/stdlib-js/stdlib/commit/ebd212174e604051293d344d39be1c6d8374a767) - **test:** migrate `constants/float64/ln-half` to ULP-based assertions [(#16181)](https://github.com/stdlib-js/stdlib/pull/16181) _(by Athan Reines)_
+-   [`9d2e90e`](https://github.com/stdlib-js/stdlib/commit/9d2e90eb81237e374dbe3b2ce247130ac67d3651) - **test:** migrate `constants/float64/pi-squared` to ULP-based assertions [(#16253)](https://github.com/stdlib-js/stdlib/pull/16253) _(by Athan Reines)_
+-   [`779ed9b`](https://github.com/stdlib-js/stdlib/commit/779ed9b2f525ded51f694bbbd7639622a1091627) - **test:** migrate `constants/float64/ln-sqrt-two-pi` to ULP-based assertions [(#16211)](https://github.com/stdlib-js/stdlib/pull/16211) _(by Athan Reines)_
 -   [`fa0bc59`](https://github.com/stdlib-js/stdlib/commit/fa0bc59095b8411b20a29faa3453b15f35d46399) - **test:** migrate `constants/float64/ln-ten` to ULP-based assertions [(#16177)](https://github.com/stdlib-js/stdlib/pull/16177) _(by Athan Reines)_
 -   [`cca7aa8`](https://github.com/stdlib-js/stdlib/commit/cca7aa816606326065911bec1e56c650f7d9304b) - **test:** migrate `constants/float64/ln-two` to ULP-based assertions [(#16107)](https://github.com/stdlib-js/stdlib/pull/16107) _(by Athan Reines)_
 -   [`30ad8ec`](https://github.com/stdlib-js/stdlib/commit/30ad8ec0d36d5bf031538573371e21eb65176f74) - **test:** migrate `constants/float64/half-ln-two` to ULP-based assertions [(#16098)](https://github.com/stdlib-js/stdlib/pull/16098) _(by Athan Reines)_
@@ -55,8 +60,9 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
+-   AKULA MANOJ
 -   Athan Reines
 -   Jean Carlos Vargas
 -   Karan Anand
